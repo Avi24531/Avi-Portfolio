@@ -5,7 +5,6 @@ import { ScrollRevealText } from '@/components/animations/ScrollRevealText';
 import Link from 'next/link';
 import { useState } from 'react';
 import { Plus, X, Bot, Workflow, MessageSquare, Mic, ArrowRight, CheckCircle } from 'lucide-react';
-import { motion } from 'framer-motion';
 
 /* ─── DATA ──────────────────────────────────────────────────────────── */
 
@@ -471,16 +470,18 @@ export default function Home() {
                         </span>
                       </button>
 
-                      {openFaq === i && faq.a && (
-                        <motion.div
-                          initial={{ opacity: 0, height: 0 }}
-                          animate={{ opacity: 1, height: 'auto' }}
-                          transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-                          className="overflow-hidden"
-                        >
+                      {/* CSS grid trick: grid-rows 0fr → 1fr gives smooth height animation without JS */}
+                      <div
+                        className="overflow-hidden transition-all duration-300 ease-out"
+                        style={{
+                          display: 'grid',
+                          gridTemplateRows: openFaq === i && faq.a ? '1fr' : '0fr',
+                        }}
+                      >
+                        <div className="min-h-0">
                           <p className="text-sm text-gray-500 leading-relaxed pt-3 pb-1">{faq.a}</p>
-                        </motion.div>
-                      )}
+                        </div>
+                      </div>
                     </div>
                   ))}
                 </div>

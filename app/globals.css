@@ -1,20 +1,40 @@
 @import "tailwindcss";
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  padding: 0;
-  margin: 0;
 }
 
 html {
   scroll-behavior: smooth;
+  /* Account for sticky nav (64px) on all anchor-target sections */
+  scroll-padding-top: 64px;
 }
 
 body {
+  margin: 0;
+  padding: 0;
   background: #ffffff;
   color: #111827;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  /* Establish a stacking context so nothing accidentally escapes the normal flow */
+  isolation: isolate;
+}
+
+/* Ensure every direct page section sits in normal flow */
+section {
+  position: relative;
+  display: block;
+  width: 100%;
+  /* Sections must never collapse — their background + padding define the boundary */
+  min-height: 1px;
+}
+
+/* scroll-margin-top on all id-targeted sections so the sticky nav doesn't cover headings */
+section[id] {
+  scroll-margin-top: 64px;
 }
 
 ::selection {
