@@ -10,17 +10,21 @@ interface FadeUpProps {
   yOffset?: number;
 }
 
-export function FadeUp({ children, delay = 0, className = '', yOffset = 30 }: FadeUpProps) {
+export function FadeUp({ children, delay = 0, className = '', yOffset = 24 }: FadeUpProps) {
   return (
     <motion.div
       initial={{ opacity: 0, y: yOffset }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-50px' }}
+      viewport={{ once: true, margin: '-40px' }}
       transition={{
-        duration: 0.8,
+        duration: 0.7,
         delay,
-        ease: [0.16, 1, 0.3, 1], // soft ease-out
+        ease: [0.16, 1, 0.3, 1],
       }}
+      // CRITICAL: Do NOT use position:absolute or overflow:hidden here.
+      // The div must stay in normal document flow so it reserves its
+      // full layout height even before it has animated into view.
+      style={{ position: 'relative', willChange: 'transform, opacity' }}
       className={className}
     >
       {children}
