@@ -20,7 +20,7 @@ export function Footer() {
               <li><a href="https://linkedin.com/in/avi-chaulagain-02b7bb37b" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">LinkedIn</a></li>
               <li><a href="https://x.com/avizhzf" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">Twitter</a></li>
               <li><a href="https://github.com/Avi24531" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">GitHub</a></li>
-              <li><a href="mailto:avi.wrkflow2@gmail.com" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">Email</a></li>
+              <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=avi.wrkflow2@gmail.com" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">Email</a></li>
             </ul>
           </div>
           <div>
