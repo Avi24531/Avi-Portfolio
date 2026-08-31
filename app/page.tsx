@@ -2,6 +2,7 @@
 
 import { FadeUp } from '@/components/animations/FadeUp';
 import { ScrollRevealText } from '@/components/animations/ScrollRevealText';
+import { EmailButton } from '@/components/ui/EmailButton';
 import Link from 'next/link';
 import { useState } from 'react';
 import { Plus, X, Bot, Workflow, MessageSquare, Mic, ArrowRight, CheckCircle } from 'lucide-react';
@@ -138,12 +139,7 @@ export default function Home() {
                 </p>
               </FadeUp>
               <FadeUp delay={0.45}>
-                <Link
-                  href="mailto:avi@example.com"
-                  className="inline-flex items-center justify-center bg-gray-900 hover:bg-black text-white text-sm font-medium px-7 py-3.5 rounded-full transition-colors w-fit"
-                >
-                  Email Me
-                </Link>
+                <EmailButton className="px-7 py-3.5 w-fit" />
               </FadeUp>
             </div>
           </div>
@@ -435,12 +431,7 @@ export default function Home() {
                   <span className="text-gray-300">Got a question?</span>{' '}
                   I probably have an answer.
                 </h2>
-                <Link
-                  href="mailto:avi@example.com"
-                  className="inline-flex items-center gap-2 bg-gray-900 hover:bg-black text-white text-sm font-medium px-6 py-3 rounded-full transition-colors"
-                >
-                  Email Me
-                </Link>
+                <EmailButton className="px-6 py-3 gap-2" />
               </div>
             </FadeUp>
 
