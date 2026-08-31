@@ -17,19 +17,19 @@ export function Footer() {
           <div>
             <h3 className="font-semibold text-gray-900 mb-4">Connect</h3>
             <ul className="space-y-3">
-              <li><a href="#" className="text-sm text-gray-500 hover:text-indigo-600">LinkedIn</a></li>
-              <li><a href="#" className="text-sm text-gray-500 hover:text-indigo-600">Twitter</a></li>
-              <li><a href="#" className="text-sm text-gray-500 hover:text-indigo-600">GitHub</a></li>
-              <li><a href="#" className="text-sm text-gray-500 hover:text-indigo-600">Email</a></li>
+              <li><a href="https://linkedin.com/in/avi-chaulagain-02b7bb37b" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">LinkedIn</a></li>
+              <li><a href="https://x.com/avizhzf" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">Twitter</a></li>
+              <li><a href="https://github.com/Avi24531" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">GitHub</a></li>
+              <li><a href="mailto:avi.wrkflow2@gmail.com" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-500 hover:text-indigo-600">Email</a></li>
             </ul>
           </div>
           <div>
             <h3 className="font-semibold text-gray-900 mb-4">Project</h3>
             <ul className="space-y-3">
-              <li><a href="#" className="text-sm text-gray-500 hover:text-indigo-600">Hire Me</a></li>
-              <li><a href="#" className="text-sm text-gray-500 hover:text-indigo-600">My Process</a></li>
-              <li><a href="#" className="text-sm text-gray-500 hover:text-indigo-600">Testimonials</a></li>
-              <li><a href="#" className="text-sm text-gray-500 hover:text-indigo-600">FAQ</a></li>
+              <li><Link href="/contact" className="text-sm text-gray-500 hover:text-indigo-600">Hire Me</Link></li>
+              <li><Link href="/#how-it-works" className="text-sm text-gray-500 hover:text-indigo-600">My Process</Link></li>
+              <li><Link href="/#testimonials" className="text-sm text-gray-500 hover:text-indigo-600">Testimonials</Link></li>
+              <li><Link href="/#faq" className="text-sm text-gray-500 hover:text-indigo-600">FAQ</Link></li>
             </ul>
           </div>
         </div>

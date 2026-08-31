@@ -207,7 +207,7 @@ export default function Home() {
       </section>
 
       {/* ── TRUST BENTO ───────────────────────────────────────────────── */}
-      <section className="relative w-full bg-white py-12">
+      <section id="testimonials" className="relative w-full bg-white py-12">
         <div className="max-w-6xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <FadeUp delay={0}>
@@ -345,7 +345,7 @@ export default function Home() {
       </section>
 
       {/* ── HOW IT WORKS — dark full-width, zig-zag ───────────────────── */}
-      <section className="relative w-full bg-gray-950 py-32 px-6">
+      <section id="how-it-works" className="relative w-full bg-gray-950 py-32 px-6">
         <div className="max-w-5xl mx-auto">
           <FadeUp delay={0}>
             <div className="text-center mb-20">
@@ -422,7 +422,7 @@ export default function Home() {
       </section>
 
       {/* ── FAQ ───────────────────────────────────────────────────────── */}
-      <section className="relative w-full bg-white py-24">
+      <section id="faq" className="relative w-full bg-white py-24">
         <div className="max-w-6xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             {/* Left */}
