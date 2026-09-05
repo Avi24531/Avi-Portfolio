@@ -1,0 +1,42 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f3ff"/>
+      <stop offset="1" stop-color="#e8e5ff"/>
+    </linearGradient>
+    <linearGradient id="node5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5bf6"/>
+      <stop offset="1" stop-color="#4c3bd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)"/>
+
+  <path d="M 190 225 L 350 225" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M 450 200 L 610 165" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M 450 250 L 610 285" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <!-- Node 1: Inbox -->
+  <rect x="70" y="165" width="120" height="120" rx="20" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <path d="M100 200 h60 v45 h-60 z" fill="#f0eeff" stroke="#c4bdf5" stroke-width="2"/>
+  <path d="M100 200 l30 25 l30 -25" fill="none" stroke="#6d5bf6" stroke-width="3"/>
+  <text x="130" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Shared Inbox</text>
+
+  <!-- Node 2: AI hub -->
+  <circle cx="400" cy="225" r="60" fill="url(#node5)"/>
+  <circle cx="400" cy="215" r="18" fill="#ffffff"/>
+  <circle cx="392" cy="212" r="3" fill="#4c3bd6"/>
+  <circle cx="408" cy="212" r="3" fill="#4c3bd6"/>
+  <path d="M392 222 q8 6 16 0" stroke="#4c3bd6" stroke-width="2" fill="none"/>
+  <text x="400" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">GPT-4 Triage</text>
+
+  <!-- Node 3a: reply -->
+  <rect x="610" y="105" width="120" height="80" rx="16" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <text x="670" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#54467a">Auto-Reply Sent</text>
+
+  <!-- Node 3b: escalate -->
+  <rect x="610" y="230" width="120" height="80" rx="16" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <text x="670" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#54467a">Escalated to Team</text>
+
+  <text x="400" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26" fill="#2a2144">AI Email Triage Agent</text>
+  <text x="400" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#6d5bf6">GPT-4 · Gmail API · Routing</text>
+</svg>

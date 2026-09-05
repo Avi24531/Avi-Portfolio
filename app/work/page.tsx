@@ -1,5 +1,6 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import { FadeUp } from '@/components/animations/FadeUp';
+import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
@@ -11,36 +12,42 @@ export const metadata: Metadata = {
 const projects = [
   {
     name: 'Lead Capture Automation',
+    image: '/work/lead-capture-automation.svg',
     desc: 'End-to-end n8n pipeline that qualifies inbound leads from multiple channels, enriches contact data, and pushes them straight into the CRM with zero manual effort.',
     tags: ['n8n', 'CRM', 'Webhooks'],
     outcome: '3× faster lead response time',
   },
   {
     name: 'AI Voice Receptionist',
+    image: '/work/ai-voice-receptionist.svg',
     desc: 'A Vapi-powered inbound voice agent that answers calls 24/7, handles FAQs, qualifies prospects, and books discovery calls into Calendly automatically.',
     tags: ['Voice AI', 'Twilio', 'Vapi'],
     outcome: '80% of calls handled without a human',
   },
   {
     name: 'WhatsApp Booking Bot',
+    image: '/work/whatsapp-booking-bot.svg',
     desc: 'WhatsApp chatbot that lets clients browse availability, confirm bookings, receive reminders, and pay via Stripe — all inside a single conversation thread.',
     tags: ['WhatsApp', 'Calendly', 'Stripe'],
     outcome: '90% reduction in no-shows',
   },
   {
     name: 'Invoice & Follow-up System',
+    image: '/work/invoice-followup-system.svg',
     desc: 'Automated invoicing pipeline that generates, sends, and chases unpaid invoices — escalating politely over time and reconciling payments in the accounting tool.',
     tags: ['Automation', 'Finance', 'n8n'],
     outcome: '40% faster average payment cycle',
   },
   {
     name: 'AI Email Triage Agent',
+    image: '/work/ai-email-triage-agent.svg',
     desc: 'GPT-4-powered agent that reads the shared inbox, categorises messages, drafts replies for routine queries, and escalates complex cases to the right team member.',
     tags: ['OpenAI', 'Email', 'GPT-4'],
     outcome: '5 hrs/week saved per team member',
   },
   {
     name: 'Onboarding Automation',
+    image: '/work/onboarding-automation.svg',
     desc: 'Multi-step onboarding sequence triggered on sign-up — provisions accounts, sends personalised welcome emails, creates Notion workspaces, and schedules a kick-off call.',
     tags: ['Make', 'Notion', 'Calendly'],
     outcome: 'Onboarding time cut from 2 days to 2 hrs',
@@ -80,9 +87,14 @@ export default function WorkPage() {
             {projects.map((p, i) => (
               <FadeUp key={i} delay={0.07 * i}>
                 <div className="group relative bg-gray-50 border border-gray-100 rounded-[24px] overflow-hidden hover:border-gray-200 hover:shadow-lg hover:shadow-gray-100/80 transition-all duration-300">
-                  <div className="relative h-[220px] bg-gray-200 flex items-center justify-center overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-br from-gray-200 to-gray-300" />
-                    <span className="relative text-gray-400 text-sm font-medium">Project Screenshot</span>
+                  <div className="relative h-[220px] overflow-hidden">
+                    <Image
+                      src={p.image}
+                      alt={p.name}
+                      fill
+                      className="object-cover"
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                    />
                     <div className="absolute inset-0 bg-gray-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                       <span className="text-white text-sm font-semibold flex items-center gap-1.5">
                         View Case Study <ArrowRight size={14} />

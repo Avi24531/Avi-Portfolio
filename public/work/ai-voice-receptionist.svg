@@ -1,0 +1,40 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f3ff"/>
+      <stop offset="1" stop-color="#e8e5ff"/>
+    </linearGradient>
+    <linearGradient id="node2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5bf6"/>
+      <stop offset="1" stop-color="#4c3bd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+
+  <path d="M 190 225 L 350 225" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M 450 225 L 610 225" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <!-- Node 1: Phone call -->
+  <rect x="70" y="165" width="120" height="120" rx="20" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <path d="M110 200 q10 -10 20 0 l8 10 q-4 8 2 14 l10 10 q6 6 14 2 l10 8 q10 10 0 20 q-30 4 -50 -16 q-20 -20 -16 -50 z" fill="#6d5bf6"/>
+  <text x="130" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Inbound Call</text>
+
+  <!-- Node 2: Voice AI hub -->
+  <circle cx="400" cy="225" r="60" fill="url(#node2)"/>
+  <rect x="380" y="200" width="8" height="50" rx="4" fill="#ffffff"/>
+  <rect x="396" y="190" width="8" height="70" rx="4" fill="#ffffff"/>
+  <rect x="412" y="205" width="8" height="40" rx="4" fill="#ffffff"/>
+  <text x="400" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Vapi Voice Agent</text>
+
+  <!-- Node 3: Calendar booking -->
+  <rect x="610" y="165" width="120" height="120" rx="20" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <rect x="635" y="195" width="70" height="60" rx="8" fill="#f0eeff" stroke="#c4bdf5" stroke-width="2"/>
+  <rect x="635" y="195" width="70" height="18" rx="8" fill="#6d5bf6"/>
+  <circle cx="655" cy="235" r="5" fill="#a3e8c4"/>
+  <circle cx="675" cy="235" r="5" fill="#c4bdf5"/>
+  <circle cx="695" cy="235" r="5" fill="#c4bdf5"/>
+  <text x="670" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Calendly Booking</text>
+
+  <text x="400" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26" fill="#2a2144">AI Voice Receptionist</text>
+  <text x="400" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#6d5bf6">Voice AI · Twilio · Vapi</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f3ff"/>
+      <stop offset="1" stop-color="#e8e5ff"/>
+    </linearGradient>
+    <linearGradient id="node6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5bf6"/>
+      <stop offset="1" stop-color="#4c3bd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg6)"/>
+
+  <path d="M 190 225 L 350 225" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M 450 225 L 610 225" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <!-- Node 1: Sign-up -->
+  <rect x="70" y="165" width="120" height="120" rx="20" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <circle cx="130" cy="205" r="16" fill="#c4bdf5"/>
+  <path d="M105 250 q25 -22 50 0" stroke="#6d5bf6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <text x="130" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">New Sign-up</text>
+
+  <!-- Node 2: automation hub -->
+  <circle cx="400" cy="225" r="60" fill="url(#node6)"/>
+  <rect x="378" y="200" width="16" height="16" rx="3" fill="#ffffff"/>
+  <rect x="406" y="200" width="16" height="16" rx="3" fill="#ffffff"/>
+  <rect x="378" y="228" width="16" height="16" rx="3" fill="#ffffff"/>
+  <rect x="406" y="228" width="16" height="16" rx="3" fill="#ffffff"/>
+  <text x="400" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Provision &amp; Notify</text>
+
+  <!-- Node 3: welcome -->
+  <rect x="610" y="165" width="120" height="120" rx="20" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <path d="M635 195 h70 v50 h-70 z" fill="#f0eeff" stroke="#c4bdf5" stroke-width="2"/>
+  <path d="M635 195 l35 28 l35 -28" fill="none" stroke="#6d5bf6" stroke-width="3"/>
+  <text x="670" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Welcome Sequence</text>
+
+  <text x="400" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26" fill="#2a2144">Onboarding Automation</text>
+  <text x="400" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#6d5bf6">Notion API · Email · Scheduling</text>
+</svg>

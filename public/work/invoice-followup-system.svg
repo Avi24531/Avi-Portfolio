@@ -1,0 +1,40 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f3ff"/>
+      <stop offset="1" stop-color="#e8e5ff"/>
+    </linearGradient>
+    <linearGradient id="node4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5bf6"/>
+      <stop offset="1" stop-color="#4c3bd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)"/>
+
+  <path d="M 190 225 L 350 225" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M 450 225 L 610 225" stroke="#c4bdf5" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <!-- Node 1: Invoice doc -->
+  <rect x="70" y="165" width="120" height="120" rx="20" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <rect x="105" y="190" width="50" height="65" rx="4" fill="#f0eeff" stroke="#c4bdf5" stroke-width="2"/>
+  <rect x="113" y="202" width="34" height="5" rx="2" fill="#6d5bf6"/>
+  <rect x="113" y="213" width="34" height="5" rx="2" fill="#c4bdf5"/>
+  <rect x="113" y="224" width="24" height="5" rx="2" fill="#c4bdf5"/>
+  <rect x="113" y="240" width="34" height="7" rx="2" fill="#a3e8c4"/>
+  <text x="130" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Invoice Generated</text>
+
+  <!-- Node 2: automation hub -->
+  <circle cx="400" cy="225" r="60" fill="url(#node4)"/>
+  <path d="M380 235 l14 -30 l6 12 l14 -18" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="414" cy="199" r="5" fill="#ffffff"/>
+  <text x="400" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Track &amp; Remind</text>
+
+  <!-- Node 3: reconciled -->
+  <rect x="610" y="165" width="120" height="120" rx="20" fill="#ffffff" stroke="#ded8fb" stroke-width="2"/>
+  <circle cx="670" cy="222" r="30" fill="#eafaf1" stroke="#a3e8c4" stroke-width="2"/>
+  <path d="M657 222 l9 9 l16 -18" stroke="#2fa86a" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="670" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#54467a">Payment Reconciled</text>
+
+  <text x="400" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26" fill="#2a2144">Invoice &amp; Follow-up System</text>
+  <text x="400" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#6d5bf6">Automation · Finance · n8n</text>
+</svg>

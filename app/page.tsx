@@ -3,6 +3,7 @@
 import { FadeUp } from '@/components/animations/FadeUp';
 import { ScrollRevealText } from '@/components/animations/ScrollRevealText';
 import { EmailButton } from '@/components/ui/EmailButton';
+import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import { Plus, X, Bot, Workflow, MessageSquare, Mic, ArrowRight, CheckCircle } from 'lucide-react';
@@ -10,10 +11,10 @@ import { Plus, X, Bot, Workflow, MessageSquare, Mic, ArrowRight, CheckCircle } f
 /* ─── DATA ──────────────────────────────────────────────────────────── */
 
 const projects = [
-  { name: 'Lead Capture Automation', tags: ['n8n', 'CRM'] },
-  { name: 'AI Voice Receptionist', tags: ['Voice AI', 'Twilio'] },
-  { name: 'WhatsApp Booking Bot', tags: ['WhatsApp', 'Calendly'] },
-  { name: 'Invoice & Follow-up System', tags: ['Automation', 'Finance'] },
+  { name: 'Lead Capture Automation', image: '/work/lead-capture-automation.svg', tags: ['n8n', 'CRM'] },
+  { name: 'AI Voice Receptionist', image: '/work/ai-voice-receptionist.svg', tags: ['Voice AI', 'Twilio'] },
+  { name: 'WhatsApp Booking Bot', image: '/work/whatsapp-booking-bot.svg', tags: ['WhatsApp', 'Calendly'] },
+  { name: 'Invoice & Follow-up System', image: '/work/invoice-followup-system.svg', tags: ['Automation', 'Finance'] },
 ];
 
 const services = [
@@ -178,9 +179,13 @@ export default function Home() {
               <FadeUp key={i} delay={0.08 * i}>
                 {/* Fixed height card — height is always reserved in layout */}
                 <div className="group relative h-[280px] bg-gray-100 rounded-[24px] overflow-hidden cursor-pointer">
-                  <div className="absolute inset-0 bg-gray-200 flex items-center justify-center text-gray-400 text-sm font-medium">
-                    Project Screenshot
-                  </div>
+                  <Image
+                    src={p.image}
+                    alt={p.name}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                  />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   <div className="absolute bottom-4 left-4">
                     <p className="text-white font-semibold text-base mb-2 drop-shadow">{p.name}</p>
