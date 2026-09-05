@@ -228,14 +228,18 @@ export default function Home() {
               <div className="h-full bg-gray-900 rounded-[24px] p-8 flex flex-col gap-4">
                 <span className="text-6xl text-indigo-400 font-serif leading-none">&ldquo;</span>
                 <p className="text-white text-sm leading-relaxed flex-1">
-                  Avi built us an AI booking bot in under a week. It now handles 90% of our inbound
-                  enquiries automatically. Genuinely impressive work.
+                  Avi exceeded my expectations from start to finish. He communicated clearly,
+                  understood my requirements, and delivered high-quality work on time. The solution
+                  was well-structured, reliable, and exactly what I needed. I&apos;d definitely work
+                  with him again.
                 </p>
                 <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 bg-gray-700 rounded-full flex-shrink-0" />
+                  <div className="w-8 h-8 bg-indigo-700 rounded-full flex-shrink-0 flex items-center justify-center">
+                    <span className="text-white text-[10px] font-bold tracking-wide">AK</span>
+                  </div>
                   <div>
-                    <p className="text-white text-sm font-semibold">Sarah K.</p>
-                    <p className="text-gray-400 text-xs">Founder, MediBook Clinic</p>
+                    <p className="text-white text-sm font-semibold">Adhi Kesavan</p>
+                    <p className="text-gray-400 text-xs">[role/title]</p>
                   </div>
                 </div>
               </div>
